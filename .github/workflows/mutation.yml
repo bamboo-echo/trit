@@ -2,8 +2,6 @@ name: mutation
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 4 * * 1"
   pull_request:
 
 permissions:
